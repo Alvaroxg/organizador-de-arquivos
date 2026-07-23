@@ -1,0 +1,17 @@
+# O .gitignore diz ao Git quais arquivos ele deve IGNORAR
+# (não enviar pro GitHub). Útil pra lixo do sistema e senhas.
+
+# Arquivos temporários do Python
+__pycache__/
+*.pyc
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Pasta de ambiente virtual (você vai aprender sobre isso mais pra frente)
+venv/
+.venv/
+
+# Arquivos com segredos/senhas — NUNCA envie isso pro GitHub!
+.env

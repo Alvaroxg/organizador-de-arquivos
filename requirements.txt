@@ -1,0 +1,7 @@
+# Este arquivo lista as bibliotecas EXTERNAS que o projeto precisa.
+# Como este projeto usa só ferramentas que já vêm com o Python
+# (pathlib e shutil), ele está vazio por enquanto — e tudo bem!
+#
+# Quando você usar bibliotecas de fora (ex: 'requests'), elas entram aqui,
+# uma por linha, e qualquer pessoa instala tudo de uma vez com:
+#   pip install -r requirements.txt
