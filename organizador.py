@@ -36,7 +36,7 @@ def descobrir_categoria(extensao):
     return "Outros"
 
 
-def organizar(caminho_da_pasta):
+def organizar(caminho_da_pasta, modo):
     """Função principal: percorre a pasta e move cada arquivo
     para a subpasta correta."""
 
@@ -72,7 +72,11 @@ def organizar(caminho_da_pasta):
         pasta_destino.mkdir(exist_ok=True)
 
         # Move o arquivo para dentro da subpasta.
-        shutil.move(str(arquivo), str(pasta_destino / arquivo.name))
+     
+        if modo == "s":
+            print("Simulado realizados")   # aqui você escreve a mensagem do que SERIA feito, sem mover
+        else:
+            shutil.move(str(arquivo), str(pasta_destino / arquivo.name))
 
         print(f"  ✅ {arquivo.name}  →  {categoria}/")
         contador += 1
@@ -85,7 +89,8 @@ def organizar(caminho_da_pasta):
 if __name__ == "__main__":
     print("=== Organizador de Arquivos ===\n")
 
-    # input() pergunta algo pra você no terminal e espera você digitar.
+   # input() pergunta algo pra você no terminal e espera você digitar.
     caminho = input("Digite o caminho da pasta que quer organizar: ")
+    modo = input("Só simular ? (s/n)")
 
-    organizar(caminho)
+    organizar(caminho, modo)  
